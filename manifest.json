@@ -1,0 +1,2 @@
+{"name":"Handwell","short_name":"Handwell","description":"Doorgeven zonder zorgen","start_url":"./","scope":"./","display":"standalone","background_color":"#faf5ec","theme_color":"#2f6b57","lang":"nl",
+ "icons":[{"src":"icoon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
